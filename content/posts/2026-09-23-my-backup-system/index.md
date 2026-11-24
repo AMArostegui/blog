@@ -1,5 +1,5 @@
 ---
-title: "My backup system"
+title: "Notes on my personal backup system"
 date: 2026-09-25
 draft: false
 tags: [Computing, General]

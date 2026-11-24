@@ -8,7 +8,7 @@ description: ""
 showToc: false
 ---
 
-I've always read, had busy and low seasons, but it's a good habit I've never let go. Nowadays, I find other hobbies disappointing. For example, every year the movie industry gets worse as both *woke* and *profit* are to blame, but I'd be lying if I don't assign a good chunk of culpability to my own industry with its constant monitoring practices, that give an excuse to the executives to pull the plug, as soon as the numbers dissapoint, without letting any show mature.
+I've always read. I've had busy and low seasons, but it's a good habit I've never let go. Nowadays, I find other hobbies disappointing. For example, every year the movie industry gets worse as both *woke* and *profit* are to blame, but I'd be lying if I don't assign a good chunk of culpability to my own industry with its constant monitoring practices, that give an excuse to the executives to pull the plug, as soon as the numbers dissapoint, without letting any show mature.
 
 But back to reading. Nowadays we have many legal platforms where we can reach any published book by clicking once. For past-times like videogames or movies, that availability backfires because their very nature provokes an inability make a decision between plentiful options. In contrast, I've always been able to easily choose a book that I end up finishing and rarely drop one before the end. My reading hobby feels grounding because its long format is not conductive to the small dopamine hits that gets you addicted but, at the same time, dissoriented and unable to focus, typical from social networks.
 
