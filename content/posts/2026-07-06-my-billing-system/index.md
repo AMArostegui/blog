@@ -2,7 +2,7 @@
 title: "My scrappy hourly billing setup for dev work"
 date: 2026-07-06
 draft: false
-tags: [General, Computing]
+tags: [General, Systems]
 author: "Antonio Miras"
 description: ""
 showToc: false
